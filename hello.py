@@ -1,7 +1,10 @@
 a = 10
 b = 5
-if a != b:
+c = 20
+if c < a + b:
     print("Hello Git")
-else:
+elif c > a + b:
     print("Hello GitHub")
+else:
+    print("Hello World")
     
